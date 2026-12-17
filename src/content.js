@@ -86,7 +86,7 @@ export const content = {
     earlierSites: sites(['International trade · WordPress', 'Communication agency · WordPress', 'Real estate · WordPress']),
     about: [
       'I have a degree in Social Communication and have been building websites since 2021. I have worked remotely for a company in Spain and in a React team using Scrum. I also founded a community management agency and my own brand, where I handled everything from product to sales.',
-      'Today I build sites and stores at Confluencia, the studio I run with my sister. I like work that is sometimes creative and sometimes technical, and I am looking for agencies and small teams abroad that need someone to build and look after their sites.',
+      'Today I build sites and stores at Confluencia, the studio I run with my sister. I like work that is sometimes creative and sometimes technical, and I am looking for agencies and teams in Argentina and abroad that need someone to build and look after their sites.',
     ],
   },
 
@@ -156,7 +156,7 @@ export const content = {
     earlierSites: sites(['Comercio internacional · WordPress', 'Agencia de comunicación · WordPress', 'Inmobiliaria · WordPress']),
     about: [
       'Soy Licenciada en Comunicación Social y armo sitios web desde 2021. Trabajé en remoto para una empresa de España y en un equipo de React con Scrum. También fundé una agencia de community management y mi propia marca, donde me ocupé de todo, del producto a la venta.',
-      'Hoy armo sitios y tiendas en Confluencia, el estudio que llevo con mi hermana. Me gusta el trabajo que a veces es creativo y a veces técnico, y busco agencias y equipos chicos del exterior que necesiten a alguien que construya y cuide sus sitios.',
+      'Hoy armo sitios y tiendas en Confluencia, el estudio que llevo con mi hermana. Me gusta el trabajo que a veces es creativo y a veces técnico, y busco agencias y equipos nacionales y del exterior que necesiten a alguien que construya y cuide sus sitios.',
     ],
   },
 }
