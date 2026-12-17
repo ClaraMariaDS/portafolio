@@ -24,16 +24,16 @@ export const content = {
     ...shared,
     ui: { work: 'Work', about: 'About', contact: 'Contact', selected: 'Selected work', showing: 'Showing', draft: 'draft',
       empty: 'Cases for this area are coming soon. In the meantime, see the code on', earlier: 'Earlier WordPress sites',
-      contactTitle: 'Let’s work together', contactText: 'Open to part-time or full-time remote work with agencies and small teams.', visit: 'Visit site' },
+      contactTitle: 'Let’s work together', contactText: 'Open to part-time or full-time remote work.', visit: 'Visit site' },
     role: 'WordPress & e-commerce implementer',
     headline: 'I build websites and online stores that work for the business behind them.',
-    intro: 'For agencies and small businesses, with WordPress and Elementor, WooCommerce and Shopify. I studied Social Communication, so I work on the build with the brand and the buyer in mind.',
+    intro: 'For agencies and businesses, with WordPress and Elementor, WooCommerce and Shopify. I studied Social Communication, so I work on the build with the brand and the buyer in mind.',
     location: 'Argentina · remote',
     branches: [
       { id: 'sites', title: 'Websites', text: 'WordPress and Elementor sites since 2021, from landing pages to full company sites. Setup, hosting, domain and analytics included.', tags: ['WordPress', 'Elementor', 'Landing pages'] },
       { id: 'stores', title: 'Online stores', text: 'Stores that are set up to sell and easy for the owner to run: catalog, variants, payments, shipping and handover.', tags: ['WooCommerce', 'Shopify', 'Tienda Nube'] },
       { id: 'strategy', title: 'Strategy', text: 'Before building, I work out what the business needs the site to do: concept, user flow and how the brand talks to its buyers.', tags: ['User flow', 'Brand voice', 'Communication'] },
-      { id: 'apps', title: 'AI-assisted tools', text: 'Custom plugins and small web apps built with Claude. I define the logic, review the code, test it and ship it.', tags: ['JavaScript', 'PHP', 'React'] },
+      { id: 'apps', title: 'AI-assisted tools', text: 'Custom plugins and web apps built with Claude. I define the logic, review the code, test it and ship it.', tags: ['JavaScript', 'PHP', 'React'] },
     ],
     cases: [
       {
@@ -94,16 +94,16 @@ export const content = {
     ...shared,
     ui: { work: 'Trabajos', about: 'Sobre mí', contact: 'Contacto', selected: 'Trabajos destacados', showing: 'Mostrando', draft: 'borrador',
       empty: 'Pronto vas a encontrar casos de esta área. Mientras tanto, mirá el código en', earlier: 'Sitios WordPress anteriores',
-      contactTitle: 'Trabajemos juntos', contactText: 'Disponible para trabajo remoto part-time o full-time con agencias y equipos chicos.', visit: 'Ver sitio' },
+      contactTitle: 'Trabajemos juntos', contactText: 'Disponible para trabajo remoto, part-time o full-time.', visit: 'Ver sitio' },
     role: 'Implementadora WordPress y e-commerce',
     headline: 'Armo sitios y tiendas online que funcionan para el negocio que tienen detrás.',
-    intro: 'Para agencias y negocios chicos, con WordPress y Elementor, WooCommerce y Shopify. Estudié Comunicación Social, así que construyo pensando en la marca y en quien compra.',
+    intro: 'Para agencias y negocios, con WordPress y Elementor, WooCommerce y Shopify. Estudié Comunicación Social, así que construyo pensando en la marca y en quien compra.',
     location: 'Argentina · remoto',
     branches: [
       { id: 'sites', title: 'Sitios web', text: 'Sitios en WordPress y Elementor desde 2021, de landings a sitios institucionales completos. Incluye configuración, hosting, dominio y analítica.', tags: ['WordPress', 'Elementor', 'Landings'] },
       { id: 'stores', title: 'Tiendas online', text: 'Tiendas preparadas para vender y fáciles de manejar para quien las administra: catálogo, variantes, pagos, envíos y capacitación.', tags: ['WooCommerce', 'Shopify', 'Tienda Nube'] },
       { id: 'strategy', title: 'Estrategia', text: 'Antes de construir, defino qué necesita el negocio que haga el sitio: concepto, recorrido del usuario y cómo le habla la marca a quien compra.', tags: ['Recorrido de usuario', 'Voz de marca', 'Comunicación'] },
-      { id: 'apps', title: 'Herramientas con IA', text: 'Plugins a medida y webapps chicas hechas con Claude. Defino la lógica, reviso el código, lo pruebo y lo publico.', tags: ['JavaScript', 'PHP', 'React'] },
+      { id: 'apps', title: 'Herramientas con IA', text: 'Plugins a medida y webapps hechas con Claude. Defino la lógica, reviso el código, lo pruebo y lo publico.', tags: ['JavaScript', 'PHP', 'React'] },
     ],
     cases: [
       {
